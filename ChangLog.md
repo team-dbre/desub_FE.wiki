@@ -20,13 +20,6 @@ Join
   - 회원가입 페이지 유효성검사 진행중
 <br>
 
-<h2><b>Preview</b></h2>
-
-  <img src=“https://github.com/user-attachments/assets/379cc50d-69f0-4fbe-9dca-f6b444c25cf3” width=400>
-
-<img src=“https://github.com/user-attachments/assets/f674ca10-b7e0-4b06-8f40-88abfe729ed3” width=400>
-<img src=“https://github.com/user-attachments/assets/542d515d-55bf-4a8b-8288-743e1991d5d4” width=400>
-<img src=“https://github.com/user-attachments/assets/04c9690c-4720-47dd-8cc2-b4c5852636df” width=400>
 </details>
 
 
@@ -52,10 +45,10 @@ Join
 
 <h2><b>Preview</b></h2>
 
-<img src=“https://github.com/user-attachments/assets/379cc50d-69f0-4fbe-9dca-f6b444c25cf3” width=400>
-<img src=“https://github.com/user-attachments/assets/f674ca10-b7e0-4b06-8f40-88abfe729ed3” width=400>
-<img src=“https://github.com/user-attachments/assets/542d515d-55bf-4a8b-8288-743e1991d5d4” width=400>
-<img src=“https://github.com/user-attachments/assets/04c9690c-4720-47dd-8cc2-b4c5852636df” width=400>
+<img src="https://github.com/user-attachments/assets/379cc50d-69f0-4fbe-9dca-f6b444c25cf3" width=400>
+<img src="https://github.com/user-attachments/assets/f674ca10-b7e0-4b06-8f40-88abfe729ed3" width=400>
+<img src="https://github.com/user-attachments/assets/542d515d-55bf-4a8b-8288-743e1991d5d4" width=400>
+<img src="https://github.com/user-attachments/assets/04c9690c-4720-47dd-8cc2-b4c5852636df" width=400>
 
 </details>
 
@@ -72,12 +65,6 @@ Join
   - 구독 페이지 구현 및 알럿창, 구독 현황 상태관리 구현 중
 <br>
 
-<h2><b>Preview</b></h2>
-
-<img src=“https://github.com/user-attachments/assets/379cc50d-69f0-4fbe-9dca-f6b444c25cf3” width=400>
-<img src=“https://github.com/user-attachments/assets/f674ca10-b7e0-4b06-8f40-88abfe729ed3” width=400>
-<img src=“https://github.com/user-attachments/assets/542d515d-55bf-4a8b-8288-743e1991d5d4” width=400>
-<img src=“https://github.com/user-attachments/assets/04c9690c-4720-47dd-8cc2-b4c5852636df” width=400>
 </details>
 
 
@@ -92,11 +79,5 @@ Join
   - About페이지 ui, layout 구현
 <br>
 
-<h2><b>Preview</b></h2>
-
-<img src=“https://github.com/user-attachments/assets/379cc50d-69f0-4fbe-9dca-f6b444c25cf3” width=400>
-<img src=“https://github.com/user-attachments/assets/f674ca10-b7e0-4b06-8f40-88abfe729ed3” width=400>
-<img src=“https://github.com/user-attachments/assets/542d515d-55bf-4a8b-8288-743e1991d5d4” width=400>
-<img src=“https://github.com/user-attachments/assets/04c9690c-4720-47dd-8cc2-b4c5852636df” width=400>
 
 </details>
