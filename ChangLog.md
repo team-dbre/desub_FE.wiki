@@ -45,9 +45,11 @@ Join
    - 초기 UI 설계 및 구현 완료
 <br>
 <h2><b>in Progess</b></h2>
+
 - Homepage
   - Framer Motion을 활용한 애니메이션 작업 진행 중
 <br>
+
 <h2><b>Preview</b></h2>
 
 <img src=“https://github.com/user-attachments/assets/379cc50d-69f0-4fbe-9dca-f6b444c25cf3” width=400>
