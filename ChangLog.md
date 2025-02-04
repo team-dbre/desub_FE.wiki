@@ -26,6 +26,30 @@ Join
 ## 주민재
 
 <details>
+<summary><b>25.01.28-25.02.03</b></summary>
+
+<h2><b>Done</b></h2>
+
+- Homepage
+  - Framer Motion을 활용한 애니메이션 작업
+- Admin
+  - 공통 컴포넌트 생성 (Button, Input)
+  - login 페이지 UI
+  - Sidebar 제작
+  - Dashboard 페이지 UI
+<br>
+<h2><b>Next</b></h2>
+
+<br>
+
+<h2><b>Preview</b></h2>
+
+<img src="https://github.com/user-attachments/assets/053f3d78-787d-4981-ba36-d74c1cdd0059" width=400 />
+<img src="https://github.com/user-attachments/assets/4f298dfd-30e8-4a28-8950-b4a70c6e2bda" width=400 />
+
+</details>
+
+<details>
 <summary><b>25.01.21-25.01.28</b></summary>
 
 <h2><b>Done</b></h2>
