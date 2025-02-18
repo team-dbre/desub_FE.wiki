@@ -26,6 +26,40 @@ Join
 ## 주민재
 
 <details>
+<summary><b>25.02.11-25.02.17</b></summary>
+
+<h2><b>Done</b></h2>
+
+- Home, Pricing, Subscribe Mobile View
+- NotFound Page, Loading Spinner
+- Middleware 추가
+
+<h2><b>Preview</b></h2>
+
+<img src="https://github.com/user-attachments/assets/6711bf7c-3bf2-49e1-92c0-6d6bde433aaa" width=400 />
+
+<img src="https://github.com/user-attachments/assets/cf94442d-4e39-419f-a6c6-42c24f80dd69" width=300 />
+<img src="https://github.com/user-attachments/assets/8ed14ed6-f128-4c2c-b1af-7d2bf7b5055a" width=300 />
+
+<br>
+
+</details>
+
+<details>
+<summary><b>25.02.04-25.02.10</b></summary>
+
+<h2><b>Done</b></h2>
+
+- Subscription Page 리뷰 작성하기 버튼 Blink 효과 추가
+- Admin Data Search Field
+  - 검색 조건이 Date인 경우 시작~종료 구간으로 검색
+- Admin Review Page UI
+
+</details>
+
+
+
+<details>
 <summary><b>25.01.28-25.02.03</b></summary>
 
 <h2><b>Done</b></h2>
